@@ -5,6 +5,8 @@ crates/mercure/src/debug/traceable_publisher.rs	symfony/mercure	src/Debug/Tracea
 crates/mercure/src/discovery.rs	symfony/mercure	src/Discovery.php	d0dca3c654858ada61dcecbaee058c72f05de61e
 crates/mercure/src/event_subscriber/set_cookie_subscriber.rs	symfony/mercure	src/EventSubscriber/SetCookieSubscriber.php	d0dca3c654858ada61dcecbaee058c72f05de61e
 crates/mercure/src/exception.rs	symfony/mercure	src/Exception/ExceptionInterface.php	d0dca3c654858ada61dcecbaee058c72f05de61e
+crates/mercure/src/exception.rs	symfony/mercure	src/Exception/InvalidArgumentException.php	d0dca3c654858ada61dcecbaee058c72f05de61e
+crates/mercure/src/exception.rs	symfony/mercure	src/Exception/RuntimeException.php	d0dca3c654858ada61dcecbaee058c72f05de61e
 crates/mercure/src/franken_php_hub.rs	symfony/mercure	src/FrankenPhpHub.php	d0dca3c654858ada61dcecbaee058c72f05de61e
 crates/mercure/src/hub.rs	symfony/mercure	src/Hub.php	d0dca3c654858ada61dcecbaee058c72f05de61e
 crates/mercure/src/hub_interface.rs	symfony/mercure	src/HubInterface.php	d0dca3c654858ada61dcecbaee058c72f05de61e

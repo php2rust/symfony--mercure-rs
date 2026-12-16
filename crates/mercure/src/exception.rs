@@ -1,8 +1,8 @@
 //! The component's exceptions, with the PHP classes a caller can catch.
 //!
 //! Upstream: symfony/mercure src/Exception/ExceptionInterface.php
-//! src/Exception/InvalidArgumentException.php
-//! src/Exception/RuntimeException.php
+//! Upstream: symfony/mercure src/Exception/InvalidArgumentException.php
+//! Upstream: symfony/mercure src/Exception/RuntimeException.php
 
 use std::error::Error as StdError;
 use std::{fmt, result};

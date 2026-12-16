@@ -6,8 +6,8 @@ src/Debug/TraceablePublisher.php	TraceablePublisher	48	ported	crates/mercure/src
 src/Discovery.php	Discovery	28	ported	crates/mercure/src/discovery.rs
 src/EventSubscriber/SetCookieSubscriber.php	SetCookieSubscriber	27	ported	crates/mercure/src/event_subscriber/set_cookie_subscriber.rs
 src/Exception/ExceptionInterface.php	ExceptionInterface	5	ported	crates/mercure/src/exception.rs
-src/Exception/InvalidArgumentException.php	InvalidArgumentException	9	pending	
-src/Exception/RuntimeException.php	RuntimeException	5	pending	
+src/Exception/InvalidArgumentException.php	InvalidArgumentException	9	ported	crates/mercure/src/exception.rs
+src/Exception/RuntimeException.php	RuntimeException	5	ported	crates/mercure/src/exception.rs
 src/FrankenPhpHub.php	FrankenPhpHub	46	ported	crates/mercure/src/franken_php_hub.rs
 src/Hub.php	Hub	77	ported	crates/mercure/src/hub.rs
 src/HubInterface.php	HubInterface	11	ported	crates/mercure/src/hub_interface.rs
