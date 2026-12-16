@@ -1,0 +1,51 @@
+[package]
+name = "php2rust-symfony-mercure"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Port of symfony/mercure: publishes updates to a Mercure hub and builds the JWTs and cookies that authorize publishers and subscribers"
+autotests = false
+
+[lib]
+name = "mercure"
+
+[[test]]
+name = "integration"
+path = "tests/main.rs"
+
+[dependencies]
+aes = { workspace = true }
+cbc = { workspace = true }
+ecdsa = { workspace = true }
+ed25519-dalek = { workspace = true }
+getrandom = { workspace = true }
+hmac = { workspace = true }
+md-5 = { workspace = true }
+p256 = { workspace = true }
+p384 = { workspace = true }
+p521 = { workspace = true }
+php-value = { workspace = true }
+pkcs8 = { workspace = true }
+rsa = { workspace = true }
+sec1 = { workspace = true }
+sha2 = { workspace = true }
+symfony-deprecation-contracts = { workspace = true }
+symfony-event-dispatcher = { workspace = true }
+symfony-event-dispatcher-contracts = { workspace = true }
+symfony-http-client = { workspace = true }
+symfony-http-client-contracts = { workspace = true }
+symfony-http-foundation = { workspace = true }
+symfony-http-kernel = { workspace = true }
+symfony-stopwatch = { workspace = true }
+symfony-web-link = { workspace = true }
+twig = { workspace = true }
+
+[dev-dependencies]
+php-value = { workspace = true }
+rstest = { workspace = true }
+symfony-http-client = { workspace = true }
+symfony-http-foundation = { workspace = true }
+
+[lints]
+workspace = true
