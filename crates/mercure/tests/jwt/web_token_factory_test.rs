@@ -48,7 +48,7 @@ fn key(name: &str) -> Key {
 }
 
 /// The helper `secretJwk()`.
-fn secret_jwk(values: PhpArray) -> Jwk {
+fn secret_jwk(values: &PhpArray) -> Jwk {
     let encoded = base64::encode(SECRET.as_bytes());
     let k = encoded.replace('+', "-").replace('/', "_");
     let mut all = php_array!["kty" => "oct", "k" => k.trim_end_matches('=')];
@@ -66,7 +66,7 @@ fn subscribe_a() -> Vec<Grant> {
 
 /// A mock client answering with the JWK Set of `secretJwk(['kid' => 'key1'])`.
 fn jwks_client() -> Arc<MockHttpClient> {
-    let jwk = secret_jwk(php_array!["kid" => "key1"]);
+    let jwk = secret_jwk(&php_array!["kid" => "key1"]);
     let body = php_json::encode(
         &php_array!["keys" => php_array![jwk.json_serialize()]].into(),
         0,
@@ -275,7 +275,7 @@ fn testAcceptsAPreconfiguredJwsBuilder(required_claims: PhpArray) {
         Algorithm::Hmac(Hash::Sha256),
     ]));
     let factory =
-        WebTokenFactory::new(jws_builder, secret_jwk(PhpArray::new()), "HS256", Some(0)).unwrap();
+        WebTokenFactory::new(jws_builder, secret_jwk(&PhpArray::new()), "HS256", Some(0)).unwrap();
 
     let (alg, actions) = alg_and_actions(&factory, &required_claims);
 
@@ -288,7 +288,7 @@ fn testRejectsAnAlgorithmTheJwsBuilderDoesNotSupport() {
     let jws_builder = JwsBuilder::new(AlgorithmManager::new(vec![Algorithm::Hmac(Hash::Sha384)]));
 
     assert_error(
-        WebTokenFactory::new(jws_builder, secret_jwk(PhpArray::new()), "HS256", Some(0)),
+        WebTokenFactory::new(jws_builder, secret_jwk(&PhpArray::new()), "HS256", Some(0)),
         INVALID_ARGUMENT,
         "Unsupported algorithm \"HS256\", expected one of \"HS384\".",
     );

@@ -2,7 +2,13 @@
 //!
 //! Upstream: symfony/mercure src/Jwt/TokenFactoryInterface.php
 
+#![expect(
+    clippy::disallowed_types,
+    reason = "a token factory is a shared service, as in PHP"
+)]
+
 use std::fmt::Debug;
+use std::sync::Arc;
 
 use php_value::PhpArray;
 
@@ -26,3 +32,6 @@ pub trait TokenFactoryInterface: Debug + Send + Sync {
         self.create(&grants, additional_claims)
     }
 }
+
+/// A shared token factory.
+pub type SharedTokenFactory = Arc<dyn TokenFactoryInterface>;

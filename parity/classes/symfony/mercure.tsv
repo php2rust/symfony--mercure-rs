@@ -1,35 +1,35 @@
 # symfony/mercure at d0dca3c654858ada61dcecbaee058c72f05de61e: upstream file	classes	code lines	status	rust files
 .php-cs-fixer.dist.php	-	57	n/a: coding-style tool config	
-src/Authorization.php	Authorization	132	pending	
-src/Debug/TraceableHub.php	TraceableHub	81	pending	
-src/Debug/TraceablePublisher.php	TraceablePublisher	48	pending	
-src/Discovery.php	Discovery	28	pending	
-src/EventSubscriber/SetCookieSubscriber.php	SetCookieSubscriber	27	pending	
-src/Exception/ExceptionInterface.php	ExceptionInterface	5	pending	
+src/Authorization.php	Authorization	132	ported	crates/mercure/src/authorization.rs
+src/Debug/TraceableHub.php	TraceableHub	81	ported	crates/mercure/src/debug/traceable_hub.rs
+src/Debug/TraceablePublisher.php	TraceablePublisher	48	ported	crates/mercure/src/debug/traceable_publisher.rs
+src/Discovery.php	Discovery	28	ported	crates/mercure/src/discovery.rs
+src/EventSubscriber/SetCookieSubscriber.php	SetCookieSubscriber	27	ported	crates/mercure/src/event_subscriber/set_cookie_subscriber.rs
+src/Exception/ExceptionInterface.php	ExceptionInterface	5	ported	crates/mercure/src/exception.rs
 src/Exception/InvalidArgumentException.php	InvalidArgumentException	9	pending	
 src/Exception/RuntimeException.php	RuntimeException	5	pending	
-src/FrankenPhpHub.php	FrankenPhpHub	46	pending	
-src/Hub.php	Hub	77	pending	
-src/HubInterface.php	HubInterface	11	pending	
-src/HubRegistry.php	HubRegistry	23	pending	
-src/Internal/QueryBuilder.php	QueryBuilder	26	pending	
-src/Jwt/CallableTokenProvider.php	CallableTokenProvider	14	pending	
-src/Jwt/DefaultClaimsTokenFactory.php	DefaultClaimsTokenFactory	14	pending	
-src/Jwt/FactoryTokenProvider.php	FactoryTokenProvider	15	pending	
-src/Jwt/Grant.php	Grant	13	pending	
-src/Jwt/JwtClaims.php	JwtClaims	78	pending	
-src/Jwt/LcobucciFactory.php	LcobucciFactory	102	pending	
-src/Jwt/StaticJwtProvider.php	StaticJwtProvider	13	pending	
-src/Jwt/StaticTokenProvider.php	StaticTokenProvider	12	pending	
-src/Jwt/TokenFactoryInterface.php	TokenFactoryInterface	6	pending	
-src/Jwt/TokenProviderInterface.php	TokenProviderInterface	6	pending	
-src/Jwt/WebTokenFactory.php	WebTokenFactory	120	pending	
-src/MatcherInput.php	MatcherInput	54	pending	
-src/Messenger/UpdateHandler.php	UpdateHandler	18	pending	
-src/MockHub.php	MockHub	49	pending	
-src/ProtocolVersion.php	ProtocolVersion	14	pending	
-src/Publisher.php	Publisher	44	pending	
-src/PublisherInterface.php	PublisherInterface	7	pending	
-src/RemoteHubInterface.php	RemoteHubInterface	6	pending	
-src/Twig/MercureExtension.php	MercureExtension	74	pending	
-src/Update.php	Update	40	pending	
+src/FrankenPhpHub.php	FrankenPhpHub	46	ported	crates/mercure/src/franken_php_hub.rs
+src/Hub.php	Hub	77	ported	crates/mercure/src/hub.rs
+src/HubInterface.php	HubInterface	11	ported	crates/mercure/src/hub_interface.rs
+src/HubRegistry.php	HubRegistry	23	ported	crates/mercure/src/hub_registry.rs
+src/Internal/QueryBuilder.php	QueryBuilder	26	ported	crates/mercure/src/internal/query_builder.rs
+src/Jwt/CallableTokenProvider.php	CallableTokenProvider	14	ported	crates/mercure/src/jwt/callable_token_provider.rs
+src/Jwt/DefaultClaimsTokenFactory.php	DefaultClaimsTokenFactory	14	ported	crates/mercure/src/jwt/default_claims_token_factory.rs
+src/Jwt/FactoryTokenProvider.php	FactoryTokenProvider	15	ported	crates/mercure/src/jwt/factory_token_provider.rs
+src/Jwt/Grant.php	Grant	13	ported	crates/mercure/src/jwt/grant.rs
+src/Jwt/JwtClaims.php	JwtClaims	78	ported	crates/mercure/src/jwt/jwt_claims.rs
+src/Jwt/LcobucciFactory.php	LcobucciFactory	102	ported	crates/mercure/src/jwt/lcobucci_factory.rs
+src/Jwt/StaticJwtProvider.php	StaticJwtProvider	13	ported	crates/mercure/src/jwt/static_jwt_provider.rs
+src/Jwt/StaticTokenProvider.php	StaticTokenProvider	12	ported	crates/mercure/src/jwt/static_token_provider.rs
+src/Jwt/TokenFactoryInterface.php	TokenFactoryInterface	6	ported	crates/mercure/src/jwt/token_factory_interface.rs
+src/Jwt/TokenProviderInterface.php	TokenProviderInterface	6	ported	crates/mercure/src/jwt/token_provider_interface.rs
+src/Jwt/WebTokenFactory.php	WebTokenFactory	120	ported	crates/mercure/src/jwt/web_token_factory.rs
+src/MatcherInput.php	MatcherInput	54	ported	crates/mercure/src/matcher_input.rs
+src/Messenger/UpdateHandler.php	UpdateHandler	18	ported	crates/mercure/src/messenger/update_handler.rs
+src/MockHub.php	MockHub	49	ported	crates/mercure/src/mock_hub.rs
+src/ProtocolVersion.php	ProtocolVersion	14	ported	crates/mercure/src/protocol_version.rs
+src/Publisher.php	Publisher	44	ported	crates/mercure/src/publisher.rs
+src/PublisherInterface.php	PublisherInterface	7	ported	crates/mercure/src/publisher_interface.rs
+src/RemoteHubInterface.php	RemoteHubInterface	6	ported	crates/mercure/src/hub_interface.rs
+src/Twig/MercureExtension.php	MercureExtension	74	ported	crates/mercure/src/twig/mercure_extension.rs
+src/Update.php	Update	40	ported	crates/mercure/src/update.rs

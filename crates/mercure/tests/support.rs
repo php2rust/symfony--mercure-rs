@@ -2,16 +2,30 @@
 //!
 //! Upstream: none
 
-use std::sync::Mutex;
+#![expect(
+    clippy::disallowed_types,
+    reason = "hubs, providers and factories are shared services"
+)]
 
-use mercure::jwt::token_factory_interface::TokenFactoryInterface;
-use mercure::{Error, Grant};
+use std::fmt::Debug;
+use std::sync::{Arc, Mutex};
+
+use mercure::authorization::COOKIES_ATTRIBUTE;
+use mercure::hub_interface::SharedHub;
+use mercure::jwt::static_token_provider::StaticTokenProvider;
+use mercure::jwt::token_factory_interface::{SharedTokenFactory, TokenFactoryInterface};
+use mercure::jwt::token_provider_interface::SharedTokenProvider;
+use mercure::mock_hub::{MockHub, MockHubOptions};
+use mercure::{Error, Grant, Update};
 use php_value::{Key, PhpArray, Value, base64, json as php_json};
+use symfony_http_foundation::cookie::Cookie;
+use symfony_http_foundation::cookie_object::CookieObject;
+use symfony_http_foundation::request::Request;
 
 /// `expectException($class)` and `expectExceptionMessage($message)`: the
 /// error is an instance of `class` and its message contains `message`.
 #[track_caller]
-pub fn assert_error<T: std::fmt::Debug>(result: Result<T, Error>, class: &str, message: &str) {
+pub fn assert_error<T: Debug>(result: Result<T, Error>, class: &str, message: &str) {
     let error = result.expect_err("an exception");
     assert!(
         error.is_instance_of(class),
@@ -86,4 +100,40 @@ impl TokenFactoryInterface for RecordingFactory {
             .push((grants.to_vec(), additional_claims.clone()));
         Ok(String::new())
     }
+}
+
+/// `new StaticTokenProvider($jwt)`, shared.
+pub fn static_provider(jwt: &str) -> SharedTokenProvider {
+    Arc::new(StaticTokenProvider::new(jwt))
+}
+
+/// `new MockHub($url, new StaticTokenProvider('foo.bar.baz'), static fn
+/// (Update $u): string => 'dummy', $factory, ...)`, shared.
+pub fn mock_hub(
+    url: &str,
+    factory: Option<SharedTokenFactory>,
+    options: MockHubOptions,
+) -> SharedHub {
+    Arc::new(MockHub::new(
+        url,
+        static_provider("foo.bar.baz"),
+        |_: &Update| Ok("dummy".to_owned()),
+        MockHubOptions {
+            jwt_factory: factory,
+            ..options
+        },
+    ))
+}
+
+/// `Request::create($uri)`.
+pub fn request(uri: &str) -> Request {
+    Request::create(uri).unwrap()
+}
+
+/// `$request->attributes->get('_mercure_authorization_cookies')[$hub]`.
+pub fn authorization_cookie(request: &Request, hub: &str) -> Cookie {
+    let Value::Array(cookies) = request.attributes().get(COOKIES_ATTRIBUTE, Value::Null) else {
+        panic!("no cookies");
+    };
+    CookieObject::cookie(cookies.get(&Key::from(hub)).unwrap()).unwrap()
 }
