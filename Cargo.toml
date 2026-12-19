@@ -10,26 +10,26 @@ resolver = "3"
 # once, override the git sources with local paths in an uncommitted
 # .cargo/config.toml.
 [workspace.dependencies]
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
+php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", rev = "CT_NEXT" }
 
 # symfony/deprecation-contracts, event-dispatcher (SetCookieSubscriber),
 # http-client (Hub, the JWK Set download), http-foundation (cookies,
 # requests), http-kernel (the response event), stopwatch (the traceable
 # hub) and web-link (Discovery), at the symfony--symfony-rs commit
 # symfony--ux-rs pins.
-symfony-deprecation-contracts = { package = "php2rust-symfony-deprecation-contracts", git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-event-dispatcher = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-event-dispatcher-contracts = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-http-client = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-http-client-contracts = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-http-foundation = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-http-kernel = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-stopwatch = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
-symfony-web-link = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "97be7f92b2bc0473f9e6344ec7920e8db681d917" }
+symfony-deprecation-contracts = { package = "php2rust-symfony-deprecation-contracts", git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-event-dispatcher = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-event-dispatcher-contracts = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-http-client = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-http-client-contracts = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-http-foundation = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-http-kernel = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-stopwatch = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
+symfony-web-link = { git = "https://github.com/php2rust/symfony--symfony-rs", rev = "SYMFONY_NEXT" }
 
 # twig/twig (MercureExtension), at the php2rust/twigphp--Twig-rs commit
 # symfony--ux-rs pins.
-twig = { package = "php2rust-twig", git = "https://github.com/php2rust/twigphp--Twig-rs", rev = "b86307de6f19a24373076b7e1ba0546651ee3623" }
+twig = { package = "php2rust-twig", git = "https://github.com/php2rust/twigphp--Twig-rs", rev = "TWIG_A" }
 
 # The JWT signatures of the lcobucci/jwt and web-token/jwt-library
 # stand-ins (src/lcobucci, src/jose): RustCrypto crates do what PHP's
@@ -185,9 +185,9 @@ debug = "line-tables-only"
 # compatibility-tools-rs, which GitHub redirects (301) to
 # php2rust/compatibility-tools: the same repository.
 [patch."https://github.com/php2rust/compatibility-tools"]
-php2rust-value = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
-php2rust-regex = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
-php2rust-dom = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
-php2rust-dom-html = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
-php2rust-date = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
-php2rust-intl = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "7ba204b424f74b849683bad93e61fec4d54429d1" }
+php2rust-value = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "CT_NEXT" }
+php2rust-regex = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "CT_NEXT" }
+php2rust-dom = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "CT_NEXT" }
+php2rust-dom-html = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "CT_NEXT" }
+php2rust-date = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "CT_NEXT" }
+php2rust-intl = { git = "https://github.com/php2rust/compatibility-tools-rs", rev = "CT_NEXT" }
