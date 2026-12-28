@@ -2,7 +2,7 @@
 //!
 //! Upstream: symfony/mercure src/Internal/QueryBuilder.php
 
-use php_value::url::urlencode;
+use php2rs_compatibility_tools::value::url::urlencode;
 
 /// A form field's value: one string, or one field per list item; `None`
 /// leaves the field out.

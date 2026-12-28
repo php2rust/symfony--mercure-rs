@@ -16,7 +16,7 @@ use std::fmt;
 use ed25519_dalek::Signer as _;
 use p256::elliptic_curve::sec1::ToSec1Point as _;
 use php_json::{JSON_THROW_ON_ERROR, JSON_UNESCAPED_SLASHES, JSON_UNESCAPED_UNICODE};
-use php_value::{Key, PhpArray, Value, base64, json as php_json};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, base64, json as php_json};
 use rsa::traits::{PrivateKeyParts, PublicKeyParts};
 use rsa::{BoxedUint, pss};
 

@@ -3,8 +3,8 @@
 //!
 //! Upstream: symfony/mercure src/Jwt/JwtClaims.php
 
-use php_value::datetime::{DateTimeImmutable, date_default_timezone_get};
-use php_value::{Key, PhpArray, Value, url};
+use php2rs_compatibility_tools::value::datetime::{DateTimeImmutable, date_default_timezone_get};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, url};
 
 use crate::exception::{Error, Kind, Result};
 use crate::jwt::grant::{Grant, topic_list};

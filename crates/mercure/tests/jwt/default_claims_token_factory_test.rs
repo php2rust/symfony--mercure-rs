@@ -12,7 +12,7 @@ use std::sync::Arc;
 use mercure::Grant;
 use mercure::jwt::default_claims_token_factory::DefaultClaimsTokenFactory;
 use mercure::jwt::token_factory_interface::TokenFactoryInterface;
-use php_value::{PhpArray, php_array};
+use php2rs_compatibility_tools::value::{PhpArray, php_array};
 
 use crate::support::RecordingFactory;
 

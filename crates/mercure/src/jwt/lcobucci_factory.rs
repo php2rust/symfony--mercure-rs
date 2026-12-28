@@ -2,8 +2,8 @@
 //!
 //! Upstream: symfony/mercure src/Jwt/LcobucciFactory.php
 
-use php_value::datetime::DateTimeImmutable;
-use php_value::{Key, PhpArray, Value};
+use php2rs_compatibility_tools::value::datetime::DateTimeImmutable;
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value};
 
 use crate::exception::{Error, Result};
 use crate::jwt::grant::Grant;

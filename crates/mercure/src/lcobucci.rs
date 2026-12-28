@@ -16,8 +16,10 @@ use p256::ecdsa as ecdsa256;
 use p384::ecdsa as ecdsa384;
 use p521::ecdsa as ecdsa521;
 use php_json::{JSON_THROW_ON_ERROR, JSON_UNESCAPED_SLASHES, JSON_UNESCAPED_UNICODE};
-use php_value::datetime::DateTimeImmutable;
-use php_value::{Key as ArrayKey, PhpArray, Value, base64, json as php_json};
+use php2rs_compatibility_tools::value::datetime::DateTimeImmutable;
+use php2rs_compatibility_tools::value::{
+    Key as ArrayKey, PhpArray, Value, base64, json as php_json,
+};
 use rsa::pkcs1v15;
 use sha2::{Sha256, Sha384, Sha512};
 

@@ -9,7 +9,7 @@
 
 use std::sync::Arc;
 
-use php_value::Value;
+use php2rs_compatibility_tools::value::Value;
 use symfony_http_foundation::request::Request;
 use symfony_web_link::generic_link_provider::GenericLinkProvider;
 use symfony_web_link::link::Link;

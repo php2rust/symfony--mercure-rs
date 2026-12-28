@@ -11,9 +11,9 @@ use std::cmp::Ordering;
 use std::ptr;
 use std::sync::{Arc, Mutex, MutexGuard, Weak};
 
-use php_value::datetime::{DateTime, DateTimeImmutable};
-use php_value::url::parse_url;
-use php_value::{Key, PhpArray, PhpObject, PhpString, Value, ops};
+use php2rs_compatibility_tools::value::datetime::{DateTime, DateTimeImmutable};
+use php2rs_compatibility_tools::value::url::parse_url;
+use php2rs_compatibility_tools::value::{Key, PhpArray, PhpObject, PhpString, Value, ops};
 use symfony_deprecation_contracts::trigger_deprecation;
 use symfony_http_foundation::cookie::{Cookie, Expire, Options, SameSite};
 use symfony_http_foundation::cookie_object::CookieObject;

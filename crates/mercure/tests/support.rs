@@ -17,7 +17,7 @@ use mercure::jwt::token_factory_interface::{SharedTokenFactory, TokenFactoryInte
 use mercure::jwt::token_provider_interface::SharedTokenProvider;
 use mercure::mock_hub::{MockHub, MockHubOptions};
 use mercure::{Error, Grant, Update};
-use php_value::{Key, PhpArray, Value, base64, json as php_json};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, base64, json as php_json};
 use symfony_http_foundation::cookie::Cookie;
 use symfony_http_foundation::cookie_object::CookieObject;
 use symfony_http_foundation::request::Request;

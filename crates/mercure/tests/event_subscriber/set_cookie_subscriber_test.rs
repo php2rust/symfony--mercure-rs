@@ -8,7 +8,7 @@ use std::sync::Arc;
 
 use mercure::authorization::COOKIES_ATTRIBUTE;
 use mercure::event_subscriber::set_cookie_subscriber::SetCookieSubscriber;
-use php_value::{Handle, PhpArray, Value};
+use php2rs_compatibility_tools::value::{Handle, PhpArray, Value};
 use symfony_event_dispatcher::EventSubscriber;
 use symfony_http_foundation::cookie::{Cookie, Options};
 use symfony_http_foundation::cookie_object::CookieObject;

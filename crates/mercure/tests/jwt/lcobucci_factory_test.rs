@@ -9,7 +9,7 @@
 use mercure::jwt::lcobucci_factory::LcobucciFactory;
 use mercure::jwt::token_factory_interface::TokenFactoryInterface;
 use mercure::{Grant, ProtocolVersion};
-use php_value::{Key, PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, php_array};
 use rstest::{fixture, rstest};
 
 use crate::support::{INVALID_ARGUMENT, assert_error, at, decode};

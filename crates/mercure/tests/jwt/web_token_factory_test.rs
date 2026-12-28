@@ -17,7 +17,9 @@ use mercure::jose::{Algorithm, AlgorithmManager, Jwk, JwsBuilder};
 use mercure::jwt::token_factory_interface::TokenFactoryInterface;
 use mercure::jwt::web_token_factory::WebTokenFactory;
 use mercure::lcobucci::Hash;
-use php_value::{Key, PhpArray, Value, base64, json as php_json, php_array};
+use php2rs_compatibility_tools::value::{
+    Key, PhpArray, Value, base64, json as php_json, php_array,
+};
 use rstest::{fixture, rstest};
 use symfony_http_client::{MockHttpClient, MockResponse, ResponseFactory};
 

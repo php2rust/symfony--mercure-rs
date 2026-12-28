@@ -13,7 +13,7 @@ use mercure::Update;
 use mercure::jwt::static_jwt_provider::StaticJwtProvider;
 use mercure::publisher::{JwtProvider, Publisher};
 use mercure::publisher_interface::PublisherInterface;
-use php_value::PhpArray;
+use php2rs_compatibility_tools::value::PhpArray;
 use symfony_http_client::{MockHttpClient, MockResponse, ResponseFactory};
 
 use crate::hub_test::{JWT, URL, assert_publish_request, book_update};

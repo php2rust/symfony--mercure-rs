@@ -16,8 +16,10 @@ use mercure::jwt::lcobucci_factory::LcobucciFactory;
 use mercure::jwt::token_factory_interface::SharedTokenFactory;
 use mercure::mock_hub::MockHubOptions;
 use mercure::{Grant, ProtocolVersion};
-use php_value::datetime::{DateTimeImmutable, TimeZone};
-use php_value::{Key, PhpArray, PhpString, Value, json as php_json, php_array};
+use php2rs_compatibility_tools::value::datetime::{DateTimeImmutable, TimeZone};
+use php2rs_compatibility_tools::value::{
+    Key, PhpArray, PhpString, Value, json as php_json, php_array,
+};
 use rstest::rstest;
 use symfony_http_foundation::cookie::{Cookie, Options, SameSite};
 use symfony_http_foundation::cookie_object::CookieObject;
