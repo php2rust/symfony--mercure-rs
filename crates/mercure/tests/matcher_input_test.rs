@@ -4,7 +4,7 @@
 
 use mercure::Grant;
 use mercure::matcher_input::{flatten_to_exact_or_fail, normalize, normalize_grants};
-use php_value::{PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{PhpArray, Value, php_array};
 
 use crate::support::{INVALID_ARGUMENT, assert_error};
 

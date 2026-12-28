@@ -13,7 +13,7 @@ use mercure::jwt::factory_token_provider::FactoryTokenProvider;
 use mercure::jwt::lcobucci_factory::LcobucciFactory;
 use mercure::jwt::token_provider_interface::TokenProviderInterface;
 use mercure::{Grant, ProtocolVersion};
-use php_value::{PhpArray, php_array};
+use php2rs_compatibility_tools::value::{PhpArray, php_array};
 
 use crate::support::RecordingFactory;
 

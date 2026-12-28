@@ -3,8 +3,8 @@
 //! Upstream: symfony/mercure src/Jwt/WebTokenFactory.php
 
 use php_json::JSON_THROW_ON_ERROR;
-use php_value::datetime::DateTimeImmutable;
-use php_value::{Key, PhpArray, Value, json as php_json};
+use php2rs_compatibility_tools::value::datetime::DateTimeImmutable;
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, json as php_json};
 
 use crate::exception::{Error, Kind, Result};
 use crate::http::{self, SharedHttpClient};

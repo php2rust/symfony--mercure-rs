@@ -15,7 +15,7 @@ use mercure::jwt::lcobucci_factory::LcobucciFactory;
 use mercure::mock_hub::MockHubOptions;
 use mercure::twig::mercure_extension::MercureExtension;
 use mercure::{Grant, ProtocolVersion};
-use php_value::{Handle, Key, PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{Handle, Key, PhpArray, Value, php_array};
 use symfony_http_foundation::request::Request;
 use symfony_http_foundation::request_stack::{RequestHandle, RequestStack};
 

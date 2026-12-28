@@ -4,7 +4,7 @@
 //!
 //! Upstream: symfony/mercure src/EventSubscriber/SetCookieSubscriber.php
 
-use php_value::Value;
+use php2rs_compatibility_tools::value::Value;
 use symfony_event_dispatcher::{
     Callable, EventDispatcherInterface, EventObject, EventSubscriber, Subscription, UndefinedMethod,
 };

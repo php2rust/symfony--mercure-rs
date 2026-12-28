@@ -1,33 +1,34 @@
 [workspace]
 members = [
     "crates/mercure",
+    # The old name, for repositories that still use it.
+    "old-names/*",
 ]
 resolver = "3"
 
 # PHP behaviour crates from php2rust/compatibility-tools. The php2rust
 # repositories name each other by `branch = "main"`, so a build has one copy
-# of each crate; Cargo.lock records the commits. The alias keeps
-# `php_value::` in code. To work on several repositories at once, override
+# of each crate; Cargo.lock records the commits. To work on several repositories at once, override
 # the git sources with local paths in an uncommitted .cargo/config.toml.
 [workspace.dependencies]
-php-value = { package = "php2rust-value", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
+php2rs-compatibility-tools = { version = "0.1.0", git = "https://github.com/php2rust/compatibility-tools", branch = "main" }
 
 # symfony/deprecation-contracts, event-dispatcher (SetCookieSubscriber),
 # http-client (Hub, the JWK Set download), http-foundation (cookies,
 # requests), http-kernel (the response event), stopwatch (the traceable hub)
 # and web-link (Discovery), from php2rust/symfony--symfony-rs.
-symfony-deprecation-contracts = { package = "php2rust-symfony-deprecation-contracts", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-event-dispatcher = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-event-dispatcher-contracts = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-http-client = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-http-client-contracts = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-http-foundation = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-http-kernel = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-stopwatch = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
-symfony-web-link = { git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-deprecation-contracts = { package = "php2rs-rustfony-deprecation-contracts", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-event-dispatcher = { package = "php2rs-rustfony-event-dispatcher", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-event-dispatcher-contracts = { package = "php2rs-rustfony-event-dispatcher-contracts", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-http-client = { package = "php2rs-rustfony-http-client", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-http-client-contracts = { package = "php2rs-rustfony-http-client-contracts", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-http-foundation = { package = "php2rs-rustfony-http-foundation", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-http-kernel = { package = "php2rs-rustfony-http-kernel", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-stopwatch = { package = "php2rs-rustfony-stopwatch", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
+symfony-web-link = { package = "php2rs-rustfony-web-link", version = "0.1.0", git = "https://github.com/php2rust/symfony--symfony-rs", branch = "main" }
 
 # twig/twig (MercureExtension), from php2rust/twigphp--Twig-rs.
-twig = { package = "php2rust-twig", git = "https://github.com/php2rust/twigphp--Twig-rs", branch = "main" }
+twig = { package = "php2rs-twigphp-twig", version = "0.1.0", git = "https://github.com/php2rust/twigphp--Twig-rs", branch = "main" }
 
 # The JWT signatures of the lcobucci/jwt and web-token/jwt-library
 # stand-ins (src/lcobucci, src/jose): RustCrypto crates do what PHP's

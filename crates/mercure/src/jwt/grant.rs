@@ -2,7 +2,7 @@
 //!
 //! Upstream: symfony/mercure src/Jwt/Grant.php
 
-use php_value::{PhpArray, PhpObject, Value};
+use php2rs_compatibility_tools::value::{PhpArray, PhpObject, Value};
 
 /// `Grant`.
 #[derive(Debug, Clone, PartialEq)]

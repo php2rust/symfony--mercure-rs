@@ -5,8 +5,8 @@
 
 use std::any::Any;
 
-use php_value::url::rawurlencode;
-use php_value::{Key, PhpArray, PhpString, Value};
+use php2rs_compatibility_tools::value::url::rawurlencode;
+use php2rs_compatibility_tools::value::{Key, PhpArray, PhpString, Value};
 use symfony_http_foundation::request_stack::RequestStack;
 use twig::TwigCallable;
 use twig::extension::Extension;

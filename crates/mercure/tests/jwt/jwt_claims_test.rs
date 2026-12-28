@@ -9,7 +9,7 @@ use mercure::Grant;
 use mercure::jwt::jwt_claims::{
     SESSION_COOKIE_LIFETIME, build_authorization_details, resolve_lifetime,
 };
-use php_value::{Key, PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, php_array};
 use rstest::{fixture, rstest};
 
 use crate::support::{INVALID_ARGUMENT, assert_error};

@@ -12,7 +12,7 @@ use std::sync::Arc;
 use mercure::hub::{Hub, HubOptions};
 use mercure::messenger::update_handler::{Target, UpdateHandler};
 use mercure::publisher::Publisher;
-use php_value::PhpArray;
+use php2rs_compatibility_tools::value::PhpArray;
 use symfony_http_client::{MockHttpClient, MockResponse, ResponseFactory};
 
 use crate::hub_test::{JWT, URL, assert_publish_request, book_update};

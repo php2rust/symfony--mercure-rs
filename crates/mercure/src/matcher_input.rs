@@ -2,7 +2,7 @@
 //!
 //! Upstream: symfony/mercure src/MatcherInput.php
 
-use php_value::{Key, PhpArray, Value};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value};
 
 use crate::exception::{Error, Kind, Result};
 use crate::jwt::grant::Grant;

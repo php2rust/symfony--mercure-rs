@@ -1,10 +1,17 @@
 [package]
-name = "php2rust-symfony-mercure"
-version = "0.1.0"
+name = "php2rs-rustfony-mercure"
+# This crate's own version, then the version of symfony/mercure it ports.
+version = "0.1.0+0.10.0"
 edition = "2024"
 license = "MIT"
+# Not published before the owner's decision.
 publish = false
-description = "Port of symfony/mercure: publishes updates to a Mercure hub and builds the JWTs and cookies that authorize publishers and subscribers"
+description = "Unofficial Rust port of the symfony/mercure component: publishes updates to a Mercure hub and builds the JWTs and cookies that authorize publishers and subscribers. Not affiliated with or endorsed by Symfony SAS"
+repository = "https://github.com/php2rust/symfony--mercure-rs"
+homepage = "https://www.php2rust.io/"
+readme = "README.md"
+keywords = ["php", "php2rust", "symfony", "mercure"]
+include = ["/src", "/README.md", "/LICENSE*"]
 autotests = false
 
 [lib]
@@ -25,7 +32,7 @@ md-5 = { workspace = true }
 p256 = { workspace = true }
 p384 = { workspace = true }
 p521 = { workspace = true }
-php-value = { workspace = true }
+php2rs-compatibility-tools = { workspace = true, features = ["value"] }
 pkcs8 = { workspace = true }
 rsa = { workspace = true }
 sec1 = { workspace = true }
@@ -42,7 +49,6 @@ symfony-web-link = { workspace = true }
 twig = { workspace = true }
 
 [dev-dependencies]
-php-value = { workspace = true }
 rstest = { workspace = true }
 symfony-http-client = { workspace = true }
 symfony-http-foundation = { workspace = true }

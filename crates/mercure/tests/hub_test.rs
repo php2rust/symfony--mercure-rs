@@ -12,7 +12,7 @@ use std::sync::Arc;
 use mercure::hub::{Hub, HubOptions};
 use mercure::hub_interface::HubInterface;
 use mercure::{ProtocolVersion, Update};
-use php_value::{Key, PhpArray, Value, php_array};
+use php2rs_compatibility_tools::value::{Key, PhpArray, Value, php_array};
 use symfony_http_client::{
     Exception, HttpClientInterface, MockHttpClient, MockResponse, ResponseFactory,
 };
