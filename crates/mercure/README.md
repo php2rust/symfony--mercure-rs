@@ -1,7 +1,7 @@
 # php2rust-symfony-mercure
 
 Private workspace crate (library name `mercure`): a port of
-[symfony/mercure](https://github.com/symfony/mercure) 0.9.0 (`d0dca3c6`),
+[symfony/mercure](https://github.com/symfony/mercure) 0.10.0 (`b6d21860`),
 the component that publishes updates to a [Mercure](https://mercure.rocks)
 hub and builds the JWTs and cookies that authorize publishers and
 subscribers. It runs on php2rust's Symfony (php2rust/symfony--symfony-rs).

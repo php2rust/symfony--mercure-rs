@@ -83,9 +83,19 @@ pub fn at(array: &PhpArray, path: &[Key]) -> Value {
 #[derive(Debug, Default)]
 pub struct RecordingFactory {
     calls: Mutex<Vec<(Vec<Grant>, PhpArray)>>,
+    numbered: bool,
 }
 
 impl RecordingFactory {
+    /// `createRecordingTokenFactory()`: the tokens are `token-1`,
+    /// `token-2` and so on.
+    pub fn numbered() -> Arc<Self> {
+        Arc::new(Self {
+            numbered: true,
+            ..Self::default()
+        })
+    }
+
     /// The `create()` calls.
     pub fn calls(&self) -> Vec<(Vec<Grant>, PhpArray)> {
         self.calls.lock().unwrap().clone()
@@ -94,11 +104,15 @@ impl RecordingFactory {
 
 impl TokenFactoryInterface for RecordingFactory {
     fn create(&self, grants: &[Grant], additional_claims: &PhpArray) -> mercure::Result<String> {
-        self.calls
-            .lock()
-            .unwrap()
-            .push((grants.to_vec(), additional_claims.clone()));
-        Ok(String::new())
+        let mut calls = self.calls.lock().unwrap();
+        calls.push((grants.to_vec(), additional_claims.clone()));
+        let count = calls.len();
+        drop(calls);
+        Ok(if self.numbered {
+            format!("token-{count}")
+        } else {
+            String::new()
+        })
     }
 }
 
