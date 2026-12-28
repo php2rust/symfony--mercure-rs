@@ -1,4 +1,4 @@
-# symfony/mercure at d0dca3c654858ada61dcecbaee058c72f05de61e: upstream file	classes	code lines	status	rust files
+# symfony/mercure at b6d218603ddd14fa80fe3cad1361e40879514ca0: upstream file	classes	code lines	status	rust files
 .php-cs-fixer.dist.php	-	57	n/a: coding-style tool config	
 src/Authorization.php	Authorization	132	ported	crates/mercure/src/authorization.rs
 src/Debug/TraceableHub.php	TraceableHub	81	ported	crates/mercure/src/debug/traceable_hub.rs

@@ -11,15 +11,17 @@ use std::sync::Arc;
 
 use mercure::authorization::Authorization;
 use mercure::hub_registry::HubRegistry;
+use mercure::jwt::lcobucci_factory::LcobucciFactory;
 use mercure::mock_hub::MockHubOptions;
 use mercure::twig::mercure_extension::MercureExtension;
 use mercure::{Grant, ProtocolVersion};
-use php_value::{Handle, PhpArray, Value, php_array};
+use php_value::{Handle, Key, PhpArray, Value, php_array};
 use symfony_http_foundation::request::Request;
 use symfony_http_foundation::request_stack::{RequestHandle, RequestStack};
 
 use crate::support::{
-    INVALID_ARGUMENT, RecordingFactory, assert_error, authorization_cookie, mock_hub, request,
+    INVALID_ARGUMENT, RecordingFactory, assert_error, at, authorization_cookie, decode, mock_hub,
+    request,
 };
 
 const HUB_URL: &str = "https://example.com/.well-known/mercure";
@@ -78,6 +80,60 @@ fn testMercure() {
         url
     );
     cookie_is_set(&request);
+}
+
+#[test]
+fn testMercureCalledTwiceMergesTheAuthorizationCookie() {
+    let factory = LcobucciFactory::new(
+        "looooooooooooongenoughtestsecret",
+        "hmac.sha256",
+        Some(3600),
+        "",
+        ProtocolVersion::V1,
+    )
+    .unwrap();
+    let hub = mock_hub(HUB_URL, Some(Arc::new(factory)), MockHubOptions::default());
+    let (extension, request) = extension_with_request(HubRegistry::new(hub, Vec::new()));
+    let claims = php_array![
+        "iss" => "https://example.com",
+        "aud" => "https://example.com",
+        "sub" => "urn:uuid:1",
+        "client_id" => "https://example.com",
+    ];
+
+    extension
+        .mercure(
+            &"notifications".into(),
+            &php_array!["subscribe" => "notifications", "additionalClaims" => claims.clone()],
+        )
+        .unwrap();
+    extension
+        .mercure(
+            &"books/1".into(),
+            &php_array!["subscribe" => php_array!["books/1"], "additionalClaims" => claims],
+        )
+        .unwrap();
+
+    let cookie = request.with(|request: &Request| authorization_cookie(request, ""));
+    let (_, payload) = decode(&String::from_utf8_lossy(cookie.value().unwrap().as_bytes()));
+    let details = at(&payload, &[Key::from("authorization_details")]);
+    let expected = php_array![
+        php_array!["match" => "notifications"],
+        php_array!["match" => "books/1"]
+    ];
+    assert_eq!(Some(1), details.as_array().map(PhpArray::len));
+    let detail = |name| {
+        at(
+            &payload,
+            &[
+                Key::from("authorization_details"),
+                Key::Int(0),
+                Key::from(name),
+            ],
+        )
+    };
+    assert_eq!(Value::from(php_array!["subscribe"]), detail("actions"));
+    assert_eq!(Value::from(expected), detail("topics"));
 }
 
 #[test]

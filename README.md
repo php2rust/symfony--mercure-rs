@@ -28,6 +28,9 @@ php2rust's Symfony (php2rust/symfony--symfony-rs). The upstream revision is
 recorded in `parity/packages.tsv`; the current scope is in the
 [crate README](crates/mercure/README.md).
 
+[docs/differences.md](docs/differences.md) lists the differences from PHP,
+each with its issue.
+
 ## Checks
 
 There is no hosted CI. Run every gate locally, from any directory:
