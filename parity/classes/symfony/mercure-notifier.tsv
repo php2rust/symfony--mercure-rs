@@ -1,0 +1,4 @@
+# symfony/mercure-notifier at 1c47e582ac6f1a37340df015dff7c1cef6032a73: upstream file	classes	code lines	status	rust files
+MercureOptions.php	MercureOptions	55	ported	crates/mercure-notifier/src/mercure_options.rs
+MercureTransport.php	MercureTransport	61	ported	crates/mercure-notifier/src/mercure_transport.rs
+MercureTransportFactory.php	MercureTransportFactory	37	ported	crates/mercure-notifier/src/mercure_transport_factory.rs

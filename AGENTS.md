@@ -1,6 +1,6 @@
 # Instructions for agents
 
-This repository ports symfony/mercure (the Mercure component) to Rust, behaviour for behaviour. Its current scope is recorded in each crate README.
+This repository ports symfony/mercure (the Mercure component) and symfony/mercure-notifier (its notifier bridge) to Rust, behaviour for behaviour. Its current scope is recorded in each crate README.
 
 ## Per-file loop
 

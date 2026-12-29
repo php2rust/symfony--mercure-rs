@@ -28,6 +28,11 @@ php2rust's Symfony (php2rust/symfony--symfony-rs). The upstream revision is
 recorded in `parity/packages.tsv`; the current scope is in the
 [crate README](crates/mercure/README.md).
 
+The repository also has the port of
+[symfony/mercure-notifier](https://github.com/symfony/mercure-notifier), the
+Mercure transport of the Symfony notifier: see its
+[README](crates/mercure-notifier/README.md).
+
 [docs/differences.md](docs/differences.md) lists the differences from PHP,
 each with its issue.
 

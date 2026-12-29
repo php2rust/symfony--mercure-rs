@@ -1,0 +1,23 @@
+# symfony/mercure-notifier at 1c47e582ac6f1a37340df015dff7c1cef6032a73: upstream test	method	status	rust test
+Tests/MercureOptionsTest.php	MercureOptionsTest::testConstructWithDefaults	ported	crates/mercure-notifier/tests/mercure_options_test.rs::testConstructWithDefaults
+Tests/MercureOptionsTest.php	MercureOptionsTest::testConstructWithParameters	ported	crates/mercure-notifier/tests/mercure_options_test.rs::testConstructWithParameters
+Tests/MercureOptionsTest.php	MercureOptionsTest::testConstructWithWrongTopicsThrows	n/a: the Rust type of the topics excludes the wrong value	
+Tests/MercureTransportFactoryTest.php	MercureTransportFactoryTest::testCreate	ported	crates/mercure-notifier/tests/mercure_transport_factory_test.rs::testCreate
+Tests/MercureTransportFactoryTest.php	MercureTransportFactoryTest::testNotFoundHubThrows	ported	crates/mercure-notifier/tests/mercure_transport_factory_test.rs::testNotFoundHubThrows
+Tests/MercureTransportFactoryTest.php	MercureTransportFactoryTest::testSupports	ported	crates/mercure-notifier/tests/mercure_transport_factory_test.rs::testSupports
+Tests/MercureTransportFactoryTest.php	MercureTransportFactoryTest::testUnsupportedSchemeException	ported	crates/mercure-notifier/tests/mercure_transport_factory_test.rs::testUnsupportedSchemeException
+Tests/MercureTransportTest.php	MercureTransportTest::testCanSetCustomHost	n/a: upstream skips it	
+Tests/MercureTransportTest.php	MercureTransportTest::testCanSetCustomHostAndPort	n/a: upstream skips it	
+Tests/MercureTransportTest.php	MercureTransportTest::testCanSetCustomPort	n/a: upstream skips it	
+Tests/MercureTransportTest.php	MercureTransportTest::testConstructWithWrongTopicsThrows	n/a: the Rust type of the topics excludes the wrong value	
+Tests/MercureTransportTest.php	MercureTransportTest::testSendSuccessfully	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendSuccessfully
+Tests/MercureTransportTest.php	MercureTransportTest::testSendWithMercureOptions	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendWithMercureOptions
+Tests/MercureTransportTest.php	MercureTransportTest::testSendWithMercureOptionsButWithoutOptionTopic	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendWithMercureOptions
+Tests/MercureTransportTest.php	MercureTransportTest::testSendWithNonMercureOptionsThrows	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendWithNonMercureOptionsThrows
+Tests/MercureTransportTest.php	MercureTransportTest::testSendWithTransportFailureThrows	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendWithTransportFailureThrows
+Tests/MercureTransportTest.php	MercureTransportTest::testSendWithWrongTokenThrows	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendWithWrongTokenThrows
+Tests/MercureTransportTest.php	MercureTransportTest::testSendWithoutMercureOptions	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSendWithoutMercureOptions
+Tests/MercureTransportTest.php	MercureTransportTest::testSupportedMessages	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testSupportedMessages
+Tests/MercureTransportTest.php	MercureTransportTest::testToString	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testToString
+Tests/MercureTransportTest.php	MercureTransportTest::testUnsupportedMessages	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testUnsupportedMessages
+Tests/MercureTransportTest.php	MercureTransportTest::testUnsupportedMessagesTrowUnsupportedMessageTypeExceptionWhenSend	ported	crates/mercure-notifier/tests/mercure_transport_test.rs::testUnsupportedMessagesTrowUnsupportedMessageTypeExceptionWhenSend

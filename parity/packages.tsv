@@ -5,3 +5,4 @@
 # Now at v0.10.0, the newest release on 2026-12-28.
 # package	version	reference	repository
 symfony/mercure	v0.10.0	b6d218603ddd14fa80fe3cad1361e40879514ca0	https://github.com/symfony/mercure.git
+symfony/mercure-notifier	v8.2.0	1c47e582ac6f1a37340df015dff7c1cef6032a73	https://github.com/symfony/mercure-notifier.git
