@@ -1,4 +1,11 @@
 # rust file	package	upstream path	reference
+crates/mercure-notifier/src/mercure_options.rs	symfony/mercure-notifier	MercureOptions.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
+crates/mercure-notifier/src/mercure_transport.rs	symfony/mercure-notifier	MercureTransport.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
+crates/mercure-notifier/src/mercure_transport_factory.rs	symfony/mercure-notifier	MercureTransportFactory.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
+crates/mercure-notifier/tests/dummy_hub.rs	symfony/mercure-notifier	Tests/Fixtures/DummyHub.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
+crates/mercure-notifier/tests/mercure_options_test.rs	symfony/mercure-notifier	Tests/MercureOptionsTest.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
+crates/mercure-notifier/tests/mercure_transport_factory_test.rs	symfony/mercure-notifier	Tests/MercureTransportFactoryTest.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
+crates/mercure-notifier/tests/mercure_transport_test.rs	symfony/mercure-notifier	Tests/MercureTransportTest.php	1c47e582ac6f1a37340df015dff7c1cef6032a73
 crates/mercure/src/authorization.rs	symfony/mercure	src/Authorization.php	b6d218603ddd14fa80fe3cad1361e40879514ca0
 crates/mercure/src/debug/traceable_hub.rs	symfony/mercure	src/Debug/TraceableHub.php	b6d218603ddd14fa80fe3cad1361e40879514ca0
 crates/mercure/src/debug/traceable_publisher.rs	symfony/mercure	src/Debug/TraceablePublisher.php	b6d218603ddd14fa80fe3cad1361e40879514ca0
